@@ -1,0 +1,31 @@
+{
+  "input_video": "input\\166959951-1-208.mp4",
+  "result_video": "output\\hog_svm_kalman_fixed2\\result.avi",
+  "video_codec": "XVID",
+  "screenshots": {
+    "occlusion_or_fast": "output\\hog_svm_kalman_fixed2\\screenshots\\occlusion_or_fast_scene.png (frame=1)",
+    "multi_person": "output\\hog_svm_kalman_fixed2\\screenshots\\multi_person_scene.png (frame=2)",
+    "single_person": "output\\hog_svm_kalman_fixed2\\screenshots\\fallback_single_person_scene.png (fallback, frame=300)"
+  },
+  "metrics_files": {
+    "frame_csv": "output\\hog_svm_kalman_fixed2\\frame_metrics.csv",
+    "summary_csv": "output\\hog_svm_kalman_fixed2\\summary_metrics.csv",
+    "summary_txt": "output\\hog_svm_kalman_fixed2\\summary_metrics.txt"
+  },
+  "chart_files": {
+    "detections_chart": "output\\hog_svm_kalman_fixed2\\charts\\detections_per_frame.png",
+    "fps_chart": "output\\hog_svm_kalman_fixed2\\charts\\fps_over_time.png",
+    "time_chart": "output\\hog_svm_kalman_fixed2\\charts\\detection_tracking_time.png"
+  },
+  "analysis_file": "output\\hog_svm_kalman_fixed2\\paper_analysis_zh.md",
+  "summary": {
+    "total_frames": 300.0,
+    "avg_fps": 0.9674424529075623,
+    "avg_detection_ms": 1038.9488525390625,
+    "avg_tracking_ms": 0.7294736504554749,
+    "total_tracks": 82.0,
+    "lost_tracks": 59.0,
+    "id_switch_estimate": 9.0,
+    "runtime_sec": 318.8952018999844
+  }
+}

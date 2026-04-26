@@ -1,0 +1,9 @@
+﻿metric,value
+total_frames,120.000000
+avg_fps,0.716436
+avg_detection_ms,1400.779053
+avg_tracking_ms,1.240642
+total_tracks,45.000000
+lost_tracks,29.000000
+id_switch_estimate,2.000000
+runtime_sec,172.219278
